@@ -8,7 +8,6 @@ Troubleshooting
  * On Windows : `vlc.exe --verbose=2`
  * On Linux : `vlc --verbose=2`
 * On Mac : `/Applications/VLC.app/Contents/MacOS/VLC --verbose=2`
-https://github.com/exebetche/vlsub/wiki/Troubleshooting
 2. Copy and paste the output on a pastebin service website (like [pastebin.com](http://pastebin.com/))
 3. Post the url of the pastebin on the [home page](https://addons.videolan.org/content/show.php?content=148752) with a short explanation of the problem and mention your operating system and vlc version 
 
