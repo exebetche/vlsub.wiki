@@ -5,7 +5,8 @@ Troubleshooting
 
 
 1. Start Vlc in debug mode from the terminal/cmd.exe:
- * On Windows : `%ProgramFiles%\VideoLAN\VLC\vlc.exe --verbose=2`
+ * On Windows 32 bits: `%ProgramFiles%\VideoLAN\VLC\vlc.exe --verbose=2`
+ * On Windows 64 bits: `%Programfiles(x86)%\VideoLAN\VLC\vlc.exe --verbose=2`
  * On Mac : `/Applications/VLC.app/Contents/MacOS/VLC --verbose=2`
  * On Linux : `vlc --verbose=2`
 2. Copy and paste the output on a pastebin service website (like [pastebin.com](http://pastebin.com/))
