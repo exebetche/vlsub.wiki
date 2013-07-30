@@ -4,13 +4,27 @@ Troubleshooting
 ### If the extension isn't recognized (doesn't appear in "View" menu)
 
 
-1. Start Vlc in debug mode from the terminal/cmd.exe:
- * On Windows 32 bits: `start /D "%ProgramFiles%\VideoLAN\VLC\" vlc.exe --verbose=2`
- * On Windows 64 bits: `start /D "%Programfiles(x86)%\VideoLAN\VLC\" vlc.exe --verbose=2`
- * On Mac : `/Applications/VLC.app/Contents/MacOS/VLC --verbose=2`
- * On Linux : `vlc --verbose=2`
-2. Copy and paste the output on a pastebin service website (like [pastebin.com](http://pastebin.com/))
-3. Post the url of the pastebin on the [home page](https://addons.videolan.org/content/show.php?content=148752) with a short explanation of the problem and mention your operating system and vlc version 
+1. Start Vlc in debug mode with file logging :
+ * **Windows 32 bits**: Press the touch "Windows" + R and paste this command in the prompt
+```dos
+%ProgramFiles%\VideoLAN\VLC\vlc.exe --verbose=2 --file-logging --logfile=%HOMEPATH%/vlc_log.txt
+```
+ * **Windows 64 bits**: Press the touch "Windows" + R and paste this command in the prompt
+```dos
+%Programfiles(x86)%\VideoLAN\VLC\vlc.exe --verbose=2 --file-logging --logfile=%HOMEPATH%/vlc_log.txt
+```
+ * **Mac OS X**: Open the folder Applications > Utilities then double click on "Terminal" and paste this:
+```bash
+/Applications/VLC.app/Contents/MacOS/VLC --verbose=2  --file-logging --logfile=~/vlc_log.txt
+```
+ * **Linux**: open a terminal (you know how, right?) and paste this:               
+```bash
+vlc --verbose=2  --file-logging --logfile=~/vlc_log.txt
+```
+2. Stop Vlc
+3. Now, you should have a file name "vlc_log.txt" in your home directory.Copy all its contents and paste it on a pastebin service website (like [pastebin.com](http://pastebin.com/)). You can remove the file "vlc_log.txt".
+4. Post the url of the pastebin on the [home page](https://addons.videolan.org/content/show.php?content=148752) with a short explanation of the problem and mention your operating system and vlc version
+
 
 ### For any other problem (subtitles not downloading, not appearing...) 
 
