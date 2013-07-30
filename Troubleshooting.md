@@ -3,11 +3,11 @@
 1. Start Vlc in debug mode with file logging :
  * **Windows 32 bits**: Press the touch "Windows" + R and paste this command in the prompt
 ```dos
-%ProgramFiles%\VideoLAN\VLC\vlc.exe --verbose=2 --file-logging --logfile=%HOMEPATH%/vlc_log.txt
+%ProgramFiles%\VideoLAN\VLC\vlc.exe --verbose=2 --file-logging --logfile=%HOMEPATH%\vlc_log.txt
 ```
  * **Windows 64 bits**: Press the touch "Windows" + R and paste this command in the prompt
 ```dos
-%Programfiles(x86)%\VideoLAN\VLC\vlc.exe --verbose=2 --file-logging --logfile=%HOMEPATH%/vlc_log.txt
+%Programfiles(x86)%\VideoLAN\VLC\vlc.exe --verbose=2 --file-logging --logfile=%HOMEPATH%\vlc_log.txt
 ```
  * **Mac OS X**: Open the folder Applications > Utilities then double click on "Terminal" and paste this:
 ```bash
