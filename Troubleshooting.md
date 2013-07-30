@@ -11,11 +11,11 @@
 ```
  * **Mac OS X**: Open the folder Applications > Utilities then double click on "Terminal" and paste this:
 ```bash
-/Applications/VLC.app/Contents/MacOS/VLC --verbose=2 --file-logging --logfile=~/vlc_log.txt
+cd ~ && /Applications/VLC.app/Contents/MacOS/VLC --verbose=2 --file-logging --logfile=vlc_log.txt
 ```
  * **Linux**: open a terminal (you know how, right?) and paste this:               
 ```bash
-vlc --verbose=2 --file-logging --logfile=~/vlc_log.txt
+cd ~ && vlc --verbose=2 --file-logging --logfile=vlc_log.txt
 ```
 2. Stop Vlc. Now, you should have a file name "vlc_log.txt" in your home directory.
 3. Open "vlc_log.txt", copy all its contents and post it on a pastebin service website (like [pastebin.com](http://pastebin.com/)). You can remove the file.
