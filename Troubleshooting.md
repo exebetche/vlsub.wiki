@@ -1,5 +1,4 @@
-### If the extension isn't recognized (doesn't appear in "View" menu)
-
+### If the extension doesn't start or doesn't appear in the Vlc menu
 
 1. Start Vlc in debug mode with file logging :
  * **Windows 32 bits**: Press the touch "Windows" + R and paste this command in the prompt
