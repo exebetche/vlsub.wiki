@@ -1,6 +1,3 @@
-Troubleshooting
-================================
-
 ### If the extension isn't recognized (doesn't appear in "View" menu)
 
 
