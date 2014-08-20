@@ -1,19 +1,19 @@
 ### If the extension doesn't appear in the Vlc menu
 
 1. Start Vlc in debug mode with file logging :
- * **Windows 32 bits**: Press "Windows" + R (or clic Start menu > execute..) and paste this command in the prompt
+ - **Windows 32 bits**: Press "Windows" + R (or clic Start menu > execute..) and paste this command in the prompt
 ```dos
 "%ProgramFiles%\VideoLAN\VLC\vlc.exe" --verbose=2 --file-logging --logfile="%HOMEPATH%\vlc_log.txt"
 ```
- * **Windows 64 bits**: Press "Windows" + R (or clic Start menu > execute..)  and paste this command in the prompt
+ - **Windows 64 bits**: Press "Windows" + R (or clic Start menu > execute..)  and paste this command in the prompt
 ```dos
 "%Programfiles(x86)%\VideoLAN\VLC\vlc.exe" --verbose=2 --file-logging --logfile="%HOMEPATH%\vlc_log.txt"
 ```
- * **Mac OS X**: Open the folder Applications > Utilities then double click on "Terminal" and paste this:
+ - **Mac OS X**: Open the folder Applications > Utilities then double click on "Terminal" and paste this:
 ```bash
 cd ~ && /Applications/VLC.app/Contents/MacOS/VLC --verbose=2 --file-logging --logfile=vlc_log.txt
 ```
- * **Linux**: open a terminal (you know how, right?) and paste this:               
+ - **Linux**: open a terminal (you know how, right?) and paste this:               
 ```bash
 cd ~ && vlc --verbose=2 --file-logging --logfile=vlc_log.txt
 ```
