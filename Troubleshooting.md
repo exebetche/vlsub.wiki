@@ -1,7 +1,7 @@
 ### If the extension doesn't appear in the Vlc menu
 
 1. Start Vlc in debug mode with file logging :
- * **Windows 32 bits**: Press the touch "Windows" + R and paste this command in the prompt
+ * **Windows 32 bits**: Press "Windows" + R (or clic Start menu > execute..) and paste this command in the prompt
 ```dos
 "%ProgramFiles%\VideoLAN\VLC\vlc.exe" --verbose=2 --file-logging --logfile="%HOMEPATH%\vlc_log.txt"
 ```
