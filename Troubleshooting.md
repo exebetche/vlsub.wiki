@@ -17,8 +17,10 @@ cd ~ && /Applications/VLC.app/Contents/MacOS/VLC --verbose=2 --file-logging --lo
 ```bash
 cd ~ && vlc --verbose=2 --file-logging --logfile=vlc_log.txt
 ```
-**2.** Stop Vlc. 
+**2.** Stop Vlc.
+ 
 **3.** Now you should have a file name "vlc_log.txt" in your home (user) directory. Open it with any text editor, copy all its contents and post it on a pastebin service website (like [pastebin.com](http://pastebin.com/)). You can now remove the file.
+
 **4.** Post the url of the pastebin on the [VLSub home page](https://addons.videolan.org/content/show.php?content=148752) with a short explanation of the problem and mention your operating system and vlc version
 
 
