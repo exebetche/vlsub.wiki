@@ -5,7 +5,7 @@
 ```dos
 "%ProgramFiles%\VideoLAN\VLC\vlc.exe" --verbose=2 --file-logging --logfile="%HOMEPATH%\vlc_log.txt"
 ```
-  - **Windows 64 bits**: Press "Windows" + R (or clic Start menu > execute..)  and paste this command in the prompt
+  - **Windows 64 bits**: Press "Windows" + R (or click Start menu > execute..)  and paste this command in the prompt
 ```dos
 "%Programfiles(x86)%\VideoLAN\VLC\vlc.exe" --verbose=2 --file-logging --logfile="%HOMEPATH%\vlc_log.txt"
 ```
